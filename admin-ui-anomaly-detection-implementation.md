@@ -9,7 +9,7 @@ Goal: detect unusual Admin UI activity from Cedarling authorization traces, stor
 
 How to read the images: each step image uses the same four bands (1 Decide, 2 Collect, 3 Score, 4 Use). Items that belong to the step are bright, the rest are dimmed. The Mermaid diagram under each image shows the detail of the step.
 
-![Overview](images/overview.svg)
+![Overview](./images/overview.svg)
 
 Design decisions already taken:
 
